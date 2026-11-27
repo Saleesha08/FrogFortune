@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="star" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffd84d"/>
+    </radialGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b46bff"/>
+      <stop offset="1" stop-color="#5b21b6"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="94" r="92" fill="url(#aura)" opacity="0.6"/>
+  <g transform="translate(0 -6)">
+  <path d="M100 100 Q72 53.8 100 16 Q128 53.8 100 100 Z" fill="#ff4d6d" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(0.0 100 100)"/>
+  <path d="M100 100 Q72 53.8 100 16 Q128 53.8 100 100 Z" fill="#ff9f1c" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(45.0 100 100)"/>
+  <path d="M100 100 Q72 53.8 100 16 Q128 53.8 100 100 Z" fill="#ffd60a" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(90.0 100 100)"/>
+  <path d="M100 100 Q72 53.8 100 16 Q128 53.8 100 100 Z" fill="#4ade80" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(135.0 100 100)"/>
+  <path d="M100 100 Q72 53.8 100 16 Q128 53.8 100 100 Z" fill="#22d3ee" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(180.0 100 100)"/>
+  <path d="M100 100 Q72 53.8 100 16 Q128 53.8 100 100 Z" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(225.0 100 100)"/>
+  <path d="M100 100 Q72 53.8 100 16 Q128 53.8 100 100 Z" fill="#8b5cf6" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(270.0 100 100)"/>
+  <path d="M100 100 Q72 53.8 100 16 Q128 53.8 100 100 Z" fill="#ec4899" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(315.0 100 100)"/>
+  <path d="M100 100 Q82 71.4 100 48 Q118 71.4 100 100 Z" fill="#ffffff" stroke="#ffd84d" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(22.5 100 100)"/>
+  <path d="M100 100 Q82 71.4 100 48 Q118 71.4 100 100 Z" fill="#ffffff" stroke="#ffd84d" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(67.5 100 100)"/>
+  <path d="M100 100 Q82 71.4 100 48 Q118 71.4 100 100 Z" fill="#ffffff" stroke="#ffd84d" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(112.5 100 100)"/>
+  <path d="M100 100 Q82 71.4 100 48 Q118 71.4 100 100 Z" fill="#ffffff" stroke="#ffd84d" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(157.5 100 100)"/>
+  <path d="M100 100 Q82 71.4 100 48 Q118 71.4 100 100 Z" fill="#ffffff" stroke="#ffd84d" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(202.5 100 100)"/>
+  <path d="M100 100 Q82 71.4 100 48 Q118 71.4 100 100 Z" fill="#ffffff" stroke="#ffd84d" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(247.5 100 100)"/>
+  <path d="M100 100 Q82 71.4 100 48 Q118 71.4 100 100 Z" fill="#ffffff" stroke="#ffd84d" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(292.5 100 100)"/>
+  <path d="M100 100 Q82 71.4 100 48 Q118 71.4 100 100 Z" fill="#ffffff" stroke="#ffd84d" stroke-width="1.5" stroke-opacity="0.5" transform="rotate(337.5 100 100)"/>
+  <path d="M100 82 l6 12 l13 2 l-9.5 9 l2.5 13 l-12 -6.5 l-12 6.5 l2.5 -13 l-9.5 -9 l13 -2z" fill="url(#star)" stroke="#e0a000" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <path d="M30 150 h140 l-8 14 l8 14 h-140 l8 -14z" fill="url(#ribbon)" stroke="#ffd84d" stroke-width="3" stroke-linejoin="round"/>
+  <text x="100" y="172" text-anchor="middle" font-family="'Arial Black', 'Lilita One', Impact, sans-serif" font-size="22" font-weight="900" fill="#ffe680" stroke="#5b21b6" stroke-width="1" letter-spacing="2">WILD</text>
+</svg>
